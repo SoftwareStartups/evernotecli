@@ -1,0 +1,4 @@
+5f0b873075dbf1efee27dc28097bf565e6634a64:docs/TODO.md:uuid-api-key:8
+5f0b873075dbf1efee27dc28097bf565e6634a64:docs/TODO.md:uuid-api-key:10
+5f0b873075dbf1efee27dc28097bf565e6634a64:tests/test_e2e_cli.py:uuid-api-key:31
+34a6df795565dbc4ce7559b366a010d3f99fff89:evernote_mcp/thrift/Types.thrift:uuid-api-key:76
