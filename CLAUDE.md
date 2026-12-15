@@ -85,3 +85,8 @@ src/
 - `noteMetadataFromThrift()` keeps Thrift→model conversion centralized
 - Rate limit errors: write commands enqueue via `service.enqueueWrite` (`evercli drain` replays); read commands surface a user-friendly message
 - ENML parsing uses `fast-xml-parser` (Bun has no built-in XML parser)
+
+## Secrets
+
+- Never put a real credential in code, tests, fixtures or docs. Use an obvious dummy such as `00000000-0000-4000-8000-000000000000` or `test-api-key`.
+- Pre-commit runs gitleaks and `scripts/check-env-secrets.sh`, which blocks any value from the local `.env`. CI runs gitleaks over the full history. Do not bypass with `--no-verify`.
